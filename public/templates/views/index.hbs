@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="icon" href="/img/weather.jpg">
+    
+    <title>Weather App</title>
+</head>
+
+<body>
+    <div class="main-content">
+        {{>header}}
+    
+    Use this site to get your City weather!
+    <form>
+        <input placeholder="Enter your city...">
+        <button class="back-home">Search</button>
+    </form>
+
+    <p id="location"></p>
+    <p id="description"></p>
+
+    </div>
+     {{>footer}}
+
+     <script src="/js/app.js"></script>
+</body>
+
+</html>
